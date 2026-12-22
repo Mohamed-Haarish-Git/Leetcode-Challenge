@@ -50,10 +50,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0131-palindrome-partitioning) |
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0292-nim-game) |
 ## Brainteaser
 |  |
@@ -75,4 +77,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0292-nim-game) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
