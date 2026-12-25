@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0672-bulb-switcher-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
@@ -86,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
