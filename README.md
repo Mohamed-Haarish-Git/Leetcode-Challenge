@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0057-insert-interval) |
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
+| [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0037-sudoku-solver) |
 | [2262-total-appeal-of-a-string](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -96,4 +98,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0672-bulb-switcher-ii) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
