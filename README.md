@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0057-insert-interval) |
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
+| [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0131-palindrome-partitioning) |
+| [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
 | [2262-total-appeal-of-a-string](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
