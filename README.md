@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
 | [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
@@ -111,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
