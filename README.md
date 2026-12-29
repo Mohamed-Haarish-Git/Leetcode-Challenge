@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0057-insert-interval) |
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
 | [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
+| [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
@@ -116,4 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Binary Search
+|  |
+| ------- |
+| [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
+## Greedy
+|  |
+| ------- |
+| [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
 <!---LeetCode Topics End-->
