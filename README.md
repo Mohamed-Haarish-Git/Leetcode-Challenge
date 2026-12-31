@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0037-sudoku-solver) |
 | [2262-total-appeal-of-a-string](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2262-total-appeal-of-a-string) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0131-palindrome-partitioning](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0131-palindrome-partitioning) |
 | [2262-total-appeal-of-a-string](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2262-total-appeal-of-a-string) |
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
