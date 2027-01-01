@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0046-permutations) |
 | [0057-insert-interval](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0057-insert-interval) |
+| [0063-unique-paths-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0063-unique-paths-ii) |
 | [0090-subsets-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0090-subsets-ii) |
 | [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
 | [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0063-unique-paths-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0213-house-robber-ii) |
