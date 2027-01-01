@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0278-first-bad-version) |
 | [2498-frog-jump-ii](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/2498-frog-jump-ii) |
 ## Greedy
 |  |
@@ -134,4 +135,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0003-longest-substring-without-repeating-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
