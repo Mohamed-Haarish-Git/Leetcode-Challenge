@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0070-climbing-stairs) |
 | [0292-nim-game](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0319-bulb-switcher) |
@@ -139,4 +140,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0278-first-bad-version) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Mohamed-Haarish-Git/Leetcode-Challenge/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
